@@ -26,11 +26,8 @@ jobs:
 
       - name: Verifier environnement
         run: |
-          echo "Node.js version :"
           node --version
-          echo "npm version :"
           npm --version
-          echo "Contenu du dossier :"
           ls -la
 
       - name: Verifier la syntaxe
